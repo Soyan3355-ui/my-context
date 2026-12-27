@@ -36,6 +36,7 @@ Notion AI（Notion AI エージェントの設定ページ。動かさない）
 - みんなの部屋: https://app.notion.com/p/398a93e485ff81e2a312d327ce264ac4
 - コアの部屋: https://app.notion.com/p/3e6a93e485ff81519711f64448554714
 - ミーティング議事録 DB: `collection://20ea93e4-85ff-80bd-a2c6-000b309c27ea`
+- マイミーティング DB: `collection://413a93e4-85ff-8187-a315-000b50e4c3f3`（カレンダー連動の AI 会議メモ。2026-11-09 分から、講座・定例ミーティング・個別面談の記録がここに入っている。プライベート。議事録の増減を見るときは、上の DB と両方を確認する）
 
 ## 事業ページ台帳（/jigyo-update で使う）
 
@@ -44,7 +45,7 @@ Notion AI（Notion AI エージェントの設定ページ。動かさない）
 
 | 事業 | メインページ | 主な情報源 | 公開範囲 | 最終更新 |
 |---|---|---|---|---|
-| フィールドデザインカレッジ | LPイメージ（フィールドデザインカレッジ）https://app.notion.com/p/3bfa93e485ff8029b4b8fb4e20b1a06f ※メインページは要確認 | 議事録「フィールドカレッジ定期ミーティング」、Drive の LP 原稿・スライド、Gmail | 🌱 | 未 |
+| フィールドデザインカレッジ | フィールドデザインカレッジ（旧「LPイメージ」）https://app.notion.com/p/3bfa93e485ff8029b4b8fb4e20b1a06f ※メインページは要確認 | 議事録「フィールドカレッジ定期ミーティング」、Drive の LP 原稿・スライド、Gmail | 🌱 | 2026-10-21 |
 | 食べられる庭づくり基礎講座 | https://app.notion.com/p/3a3a93e485ff80839b7dedee0e68fde0 | 議事録、Drive、Gmail | 🌱 | 未 |
 | 畑は小さな大自然アカデミー | https://app.notion.com/p/3b4a93e485ff8099ad1fc404c4851fe9 | 議事録「アカデミー定期ミーティング」 | 🌱 | 未 |
 | コミュニティファーマーズラボ | https://app.notion.com/p/3a7a93e485ff80afbcbcf60c9929096a | 議事録 | 🌱 | 未 |
